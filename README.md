@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pandurang Ravan – Construction & Building Solutions
 
 A premium, responsive, bilingual (English/Marathi) Angular 17 static website starter.
@@ -39,3 +40,6 @@ Run `npm run build`. Deploy the generated `dist/pandurang-ravan-construction/bro
 - This is a static front-end website. It does not store enquiries in a database.
 - The estimator is indicative only; it is not an engineering estimate or formal quotation.
 - Contact links need a valid phone number before launch.
+=======
+# P-R-Constructions
+>>>>>>> 0c9f4e95b91f839a13cfa744a6639c28067f124c
