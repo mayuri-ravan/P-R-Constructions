@@ -1,0 +1,199 @@
+<header class="site-header">
+  <a class="brand" href="#home" (click)="closeMenu()">
+    <span class="brand-mark">PR</span>
+    <span class="brand-copy"><strong>PANDURANG RAVAN</strong><small>CONSTRUCTION & BUILDING SOLUTIONS</small></span>
+  </a>
+  <button class="menu-toggle" type="button" (click)="menuOpen = !menuOpen" aria-label="Toggle navigation">☰</button>
+  <nav [class.open]="menuOpen">
+    <a href="#about" (click)="closeMenu()">{{ language === 'en' ? 'About' : 'आमच्याबद्दल' }}</a>
+    <a href="#services" (click)="closeMenu()">{{ language === 'en' ? 'Services' : 'सेवा' }}</a>
+    <a href="#projects" (click)="closeMenu()">{{ language === 'en' ? 'Projects' : 'प्रकल्प' }}</a>
+    <a href="#designs" (click)="closeMenu()">{{ language === 'en' ? 'Design Ideas' : 'डिझाइन' }}</a>
+    <a href="#estimator" (click)="closeMenu()">{{ language === 'en' ? 'Cost Estimator' : 'खर्च अंदाज' }}</a>
+    <button class="language-btn" type="button" (click)="toggleLanguage()">{{ language === 'en' ? 'मराठी' : 'English' }}</button>
+    <a class="nav-cta" [href]="whatsappUrl()" target="_blank" rel="noopener">WhatsApp ↗</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <div class="eyebrow"><span></span>{{ language === 'en' ? 'NIPANI, KARNATAKA · 20+ YEARS OF EXPERIENCE' : 'निपाणी, कर्नाटक · २०+ वर्षांचा अनुभव' }}</div>
+      <h1>{{ language === 'en' ? 'Building dreams.' : 'स्वप्नांना आकार.' }}<br><em>{{ language === 'en' ? 'Creating landmarks.' : 'भक्कम बांधकामाची साथ.' }}</em></h1>
+      <p>{{ language === 'en' ? 'Thoughtful design, dependable construction and honest guidance for every budget.' : 'सुंदर डिझाइन, दर्जेदार बांधकाम आणि प्रत्येक बजेटसाठी योग्य मार्गदर्शन.' }}</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#projects">{{ language === 'en' ? 'Explore our work' : 'आमचे काम पहा' }} <span>↗</span></a>
+        <a class="btn btn-outline" href="#contact">{{ language === 'en' ? 'Discuss your project' : 'प्रकल्पाबद्दल बोला' }}</a>
+      </div>
+      <div class="hero-proof"><strong>20<span>+</span></strong><small>{{ language === 'en' ? 'YEARS OF BUILDING TRUST' : 'वर्षांचा विश्वास' }}</small></div>
+    </div>
+    <div class="hero-caption">DESIGNED WITH PURPOSE. BUILT TO LAST.</div>
+  </section>
+
+  <section class="intro section-wrap" id="about">
+    <div class="section-kicker">{{ language === 'en' ? 'A FOUNDATION OF TRUST' : 'विश्वासाचा भक्कम पाया' }}</div>
+    <div class="intro-grid">
+      <h2>{{ language === 'en' ? 'Every great home begins with a' : 'प्रत्येक सुंदर घराची सुरुवात' }} <em>{{ language === 'en' ? 'strong foundation.' : 'भक्कम पायापासून.' }}</em></h2>
+      <div class="intro-copy">
+        <p>{{ language === 'en' ? 'At Pandurang Ravan Construction, we bring more than two decades of hands-on experience to residential building, planning and renovation. We believe good construction is a balance of thoughtful design, dependable materials and clear communication.' : 'पांडुरंग रावण कन्स्ट्रक्शनमध्ये निवासी बांधकाम, नियोजन आणि नूतनीकरणाचा दोन दशकांहून अधिक अनुभव आहे. उत्तम डिझाइन, दर्जेदार साहित्य आणि स्पष्ट संवाद यांतून दर्जेदार बांधकाम घडते, असा आमचा विश्वास आहे.' }}</p>
+        <a class="text-link" href="#services">{{ language === 'en' ? 'Discover what we do' : 'आमच्या सेवा जाणून घ्या' }} <span>→</span></a>
+      </div>
+    </div>
+    <div class="stats">
+      <div><strong>20<span>+</span></strong><small>{{ language === 'en' ? 'Years of experience' : 'वर्षांचा अनुभव' }}</small></div>
+      <div><strong>4</strong><small>{{ language === 'en' ? 'Core services' : 'मुख्य सेवा' }}</small></div>
+      <div><strong>1:1</strong><small>{{ language === 'en' ? 'Personal attention' : 'वैयक्तिक मार्गदर्शन' }}</small></div>
+      <div><strong>100<span>%</span></strong><small>{{ language === 'en' ? 'Commitment to quality' : 'दर्जाची बांधिलकी' }}</small></div>
+    </div>
+  </section>
+
+  <section class="services-section" id="services">
+    <div class="section-wrap">
+      <div class="section-heading">
+        <div><div class="section-kicker">{{ language === 'en' ? 'WHAT WE DO' : 'आमच्या सेवा' }}</div><h2>{{ language === 'en' ? 'Built around your needs.' : 'तुमच्या गरजेनुसार बांधकाम.' }}</h2></div>
+        <p>{{ language === 'en' ? 'From the first sketch to the finishing touches, get practical guidance at every step.' : 'पहिल्या आराखड्यापासून अंतिम कामापर्यंत प्रत्येक टप्प्यावर योग्य मार्गदर्शन.' }}</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card" id="card1"><span class="service-no">01</span></article>
+        <article class="service-card"  id="card2"><span class="service-no" >02</span></article>
+        <article class="service-card"  id="card3" ><span class="service-no">03</span></article>
+        <article class="service-card"  id="card4"><span class="service-no">04</span></article>
+      </div>
+
+       <div class="service-grid-text">
+        <article class="service-card-text" ><div class="service-icon">⌂</div><h3>{{ language === 'en' ? 'Residential Construction' : 'निवासी बांधकाम' }}</h3><p>{{ language === 'en' ? 'Thoughtfully planned homes built with care, quality and attention to detail.' : 'काळजीपूर्वक नियोजन, गुणवत्ता आणि बारकाव्यांसह घराचे बांधकाम.' }}</p><a href="#contact">↗</a></article>
+        <article class="service-card-text" ><div class="service-icon">▧</div><h3>{{ language === 'en' ? 'Building Design & Planning' : 'बांधकाम डिझाइन व नियोजन' }}</h3><p>{{ language === 'en' ? 'Practical layouts and elegant elevations designed around your plot and lifestyle.' : 'तुमचा प्लॉट आणि जीवनशैली लक्षात घेऊन आराखडे व आकर्षक एलिव्हेशन.' }}</p><a href="#designs">↗</a></article>
+        <article class="service-card-text" ><div class="service-icon">⌘</div><h3>{{ language === 'en' ? 'Renovation' : 'नूतनीकरण' }}</h3><p>{{ language === 'en' ? 'Refresh, improve and make better use of your existing spaces.' : 'जुन्या जागेला नवा लुक देऊन अधिक उपयुक्त आणि सुंदर बनवा.' }}</p><a href="#contact">↗</a></article>
+        <article class="service-card-text" ><div class="service-icon">₹</div><h3>{{ language === 'en' ? 'Budget-friendly Building' : 'बजेटमधील बांधकाम' }}</h3><p>{{ language === 'en' ? 'Make informed material and design choices without losing sight of quality.' : 'गुणवत्तेशी तडजोड न करता साहित्य आणि डिझाइनचे योग्य पर्याय निवडा.' }}</p><a href="#estimator">↗</a></article>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="projects section-wrap" id="projects">
+    <div class="section-heading">
+      <div><div class="section-kicker">{{ language === 'en' ? 'SELECTED WORK' : 'निवडक कामे' }}</div><h2>{{ language === 'en' ? 'Spaces made to feel like home.' : 'घरपण जपणाऱ्या जागा.' }}</h2></div>
+      <p>{{ language === 'en' ? 'A preview of the kind of spaces, details and finishes we love creating.' : 'आम्हाला साकारायला आवडणाऱ्या घरांची आणि डिझाइनची झलक.' }}</p>
+    </div>
+    <div class="project-grid">
+      <article class="project-card project-large"><img src="assets/images/img1.jpeg" alt="Contemporary residential home exterior"><div class="project-label"><span>RESIDENTIAL</span><h3>{{ language === 'en' ? 'Contemporary living' : 'आधुनिक निवास' }}</h3></div></article>
+      <article class="project-card"><img src="assets/images/img2.jpeg" alt="Modern house exterior"><div class="project-label"><span>HOME DESIGN</span><h3>{{ language === 'en' ? 'Modern elevation' : 'आधुनिक एलिव्हेशन' }}</h3></div></article>
+      <article class="project-card"><img src="assets/images/img3.jpeg" alt="Modern house interior"><div class="project-label"><span>INTERIORS</span><h3>{{ language === 'en' ? 'Thoughtful details' : 'सुंदर अंतर्गत रचना' }}</h3></div></article>
+    </div>
+    <p class="sample-note">Illustrative inspiration images. Replace with actual Pandurang Ravan project photographs before publishing.</p>
+  </section>
+
+  <section class="design-band" id="designs">
+    <div class="design-image"></div>
+    <div class="design-copy">
+      <div class="section-kicker">{{ language === 'en' ? 'IDEAS THAT INSPIRE' : 'नवीन कल्पना, सुंदर घरे' }}</div>
+      <h2>{{ language === 'en' ? 'A design that feels like you.' : 'तुमच्या आवडीचे, तुमच्यासाठी घर.' }}</h2>
+      <p>{{ language === 'en' ? 'Explore possibilities for compact plots, family homes and modern elevations. We can help you shape an idea that works for your space and budget.' : 'लहान प्लॉट, कुटुंबासाठी घरे आणि आधुनिक एलिव्हेशनसाठी विविध कल्पना पहा. तुमची जागा आणि बजेट यांना अनुरूप डिझाइन निवडण्यासाठी आम्ही मदत करू.' }}</p>
+      <ul><li>{{ language === 'en' ? 'Compact and efficient layouts' : 'कमी जागेतील सुटसुटीत आराखडे' }}</li><li>{{ language === 'en' ? 'Modern front elevation ideas' : 'आधुनिक फ्रंट एलिव्हेशन' }}</li><li>{{ language === 'en' ? 'Practical, family-friendly spaces' : 'कुटुंबासाठी सोयीस्कर जागा' }}</li></ul>
+      <a class="btn btn-dark" href="#contact">{{ language === 'en' ? 'Talk about your design' : 'डिझाइनबद्दल चर्चा करा' }} ↗</a>
+    </div>
+  </section>
+
+  <section class="budget section-wrap" id="budget">
+    <div class="budget-text"><div class="section-kicker">{{ language === 'en' ? 'BUILD SMARTER' : 'समजूतदार बांधकाम' }}</div><h2>{{ language === 'en' ? 'A beautiful home. A considered budget.' : 'सुंदर घर, योग्य बजेट.' }}</h2><p>{{ language === 'en' ? 'A good budget starts with a clear plan. Compare material options, finalize the layout early, prioritize essentials and keep a contingency for unexpected work.' : 'योग्य बजेटची सुरुवात स्पष्ट नियोजनाने होते. साहित्याचे पर्याय तपासा, आराखडा वेळेत निश्चित करा, आवश्यक गोष्टींना प्राधान्य द्या आणि अनपेक्षित खर्चासाठी तरतूद ठेवा.' }}</p></div>
+    <div class="budget-points"><div><b>01</b><span><strong>{{ language === 'en' ? 'Plan before you build' : 'बांधकामापूर्वी नियोजन' }}</strong><small>{{ language === 'en' ? 'Finalize requirements and layout.' : 'गरजा आणि आराखडा निश्चित करा.' }}</small></span></div><div><b>02</b><span><strong>{{ language === 'en' ? 'Choose materials wisely' : 'साहित्याची योग्य निवड' }}</strong><small>{{ language === 'en' ? 'Balance durability, quality and cost.' : 'टिकाऊपणा, गुणवत्ता आणि खर्च यांचा समतोल ठेवा.' }}</small></span></div><div><b>03</b><span><strong>{{ language === 'en' ? 'Keep a contingency' : 'अतिरिक्त तरतूद ठेवा' }}</strong><small>{{ language === 'en' ? 'Allow for site-specific and unexpected costs.' : 'साइटनुसार बदलणाऱ्या खर्चासाठी तरतूद ठेवा.' }}</small></span></div></div>
+  </section>
+
+  <section class="estimator-section" id="estimator">
+    <div class="section-wrap estimator-grid">
+      <div class="estimator-intro"><div class="section-kicker">{{ language === 'en' ? 'PLAN YOUR BUDGET' : 'तुमचे बजेट ठरवा' }}</div><h2>{{ language === 'en' ? 'Get a quick construction estimate.' : 'बांधकामाचा प्राथमिक खर्च जाणून घ्या.' }}</h2><p>{{ language === 'en' ? 'Enter your planned construction area and select a finish level to calculate an indicative amount.' : 'बांधकामाचे क्षेत्रफळ आणि कामाचा दर्जा निवडून प्राथमिक खर्चाचा अंदाज मिळवा.' }}</p><small>{{ language === 'en' ? 'This calculator provides an indicative estimate, not a final quotation.' : 'हा फक्त प्राथमिक अंदाज आहे; अंतिम कोटेशन नाही.' }}</small></div>
+      <div class="calculator">
+        <div class="calc-top"><span>{{ language === 'en' ? 'CONSTRUCTION COST CALCULATOR' : 'बांधकाम खर्च कॅल्क्युलेटर' }}</span><span class="calc-dot"></span></div>
+       
+<label for="area">
+  {{ language === 'en' ? 'Construction area' : 'बांधकाम क्षेत्रफळ' }}
+  <small>(sq. ft.)</small>
+</label>
+
+<div class="input-wrap">
+  <input
+    id="area"
+    type="number"
+    min="1"
+    step="1"
+    placeholder="Enter area in sq. ft."
+    [(ngModel)]="area">
+  <span>sq. ft.</span>
+</div>
+
+<label for="rate">
+  {{ language === 'en' ? 'Construction type' : 'बांधकामाचा प्रकार' }}
+</label>
+
+<select id="rate" [(ngModel)]="rate">
+
+  <option [ngValue]="450">
+    {{ language === 'en'
+      ? 'Labour Only (Without Material) — ₹450 / sq. ft.'
+      : 'फक्त मजुरी (साहित्याशिवाय) — ₹450 / sq. ft.' }}
+  </option>
+
+  <option [ngValue]="1400">
+    {{ language === 'en'
+      ? 'Material + Labour (Load Bearing, Without RCC) — ₹1,400 / sq. ft.'
+      : 'साहित्य + मजुरी (लोड बेअरिंग, RCC शिवाय) — ₹1,400 / sq. ft.' }}
+  </option>
+
+  <option [ngValue]="1800">
+    {{ language === 'en'
+      ? 'Material + Labour (Complete RCC) — ₹1,800 / sq. ft.'
+      : 'साहित्य + मजुरी (पूर्ण RCC बांधकाम) — ₹1,800 / sq. ft.' }}
+  </option>
+
+</select>
+
+<div class="estimate-result">
+  <span>
+    {{ language === 'en'
+      ? 'YOUR ESTIMATED CONSTRUCTION COST'
+      : 'तुमच्या बांधकामाचा अंदाजित खर्च' }}
+  </span>
+
+  <strong>{{ currencyEstimate }}</strong>
+
+  <small>
+    {{ area || 0 }} sq. ft. × ₹{{ rate | number }} / sq. ft.
+  </small>
+</div>
+
+<button
+  class="btn btn-gold calc-button"
+  type="button"
+  [disabled]="!area || area <= 0"
+  (click)="sendEstimate()">
+
+  {{ language === 'en'
+    ? 'Enquire on WhatsApp'
+    : 'WhatsApp वर चौकशी करा' }} ↗
+
+</button>
+
+        <p class="calc-disclaimer">{{ language === 'en' ? 'Actual costs vary by design, soil, materials, labour, location and specifications. Confirm rates with the contractor.' : 'प्रत्यक्ष खर्च डिझाइन, जमीन, साहित्य, मजुरी, ठिकाण आणि कामाच्या तपशीलांनुसार बदलू शकतो. अंतिम दर कंत्राटदाराकडून निश्चित करून घ्या.' }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <div class="section-kicker">{{ language === 'en' ? 'LET’S BUILD SOMETHING' : 'चला, स्वप्नातील घर बांधूया' }}</div>
+      <h2>{{ language === 'en' ? 'Your idea deserves a strong start.' : 'तुमच्या स्वप्नाला भक्कम सुरुवात देऊया.' }}</h2>
+      <p>{{ language === 'en' ? 'Tell us what you have in mind. Let’s discuss your plot, plans and budget.' : 'तुमच्या घराची कल्पना, प्लॉट आणि बजेट याबद्दल आजच चर्चा करूया.' }}</p>
+      <div class="contact-actions"><a class="btn btn-gold" [href]="whatsappUrl()" target="_blank" rel="noopener">WhatsApp us ↗</a><a class="btn btn-outline" [href]="'tel:' + displayPhone.replaceAll(' ', '')">Call {{ displayPhone }}</a></div>
+      <div class="contact-location">⌖ &nbsp; Nipani, Karnataka, India</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="brand footer-brand" href="#home"><span class="brand-mark">PR</span><span class="brand-copy"><strong>PANDURANG RAVAN</strong><small>CONSTRUCTION & BUILDING SOLUTIONS</small></span></a>
+  <span>© {{ 2026 }} Pandurang Ravan. {{ language === 'en' ? 'Built on trust.' : 'विश्वासाचा पाया.' }}</span>
+  <a href="#home">BACK TO TOP ↑</a>
+</footer>
+
+<a class="floating-whatsapp" [href]="whatsappUrl()" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
